@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "source": "windows",
+  "events": [
+    {
+      "id": "LAB-WIN01:1",
+      "timestamp": "2026-12-01T10:00:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 1,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:00:00Z",
+        "Image": "powershell.exe",
+        "ParentImage": "WINWORD.EXE",
+        "CommandLine": "powershell.exe -NoProfile -EncodedCommand ZABlAG0AbwA=",
+        "ProcessGuid": "{office-shell}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:2",
+      "timestamp": "2026-12-01T10:01:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 3,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 2,
+        "EventID": 3,
+        "UtcTime": "2026-12-01T10:01:00Z",
+        "Image": "powershell.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "",
+        "ProcessGuid": "{office-shell}",
+        "DestinationIp": "203.0.113.10",
+        "DestinationPort": "443"
+      }
+    },
+    {
+      "id": "LAB-WIN01:3",
+      "timestamp": "2026-12-01T10:02:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 3,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:02:00Z",
+        "Image": "rundll32.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "rundll32.exe javascript:\"synthetic-demo-only\"",
+        "ProcessGuid": "{process-3}"
+      }
+    },
+    {
+      "id": "LAB-WIN02:2",
+      "timestamp": "2026-12-01T10:02:00+00:00",
+      "host": "LAB-WIN02",
+      "type": 3,
+      "data": {
+        "Computer": "LAB-WIN02",
+        "EventRecordID": 2,
+        "EventID": 3,
+        "UtcTime": "2026-12-01T10:02:00Z",
+        "Image": "powershell.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "",
+        "ProcessGuid": "{office-shell}",
+        "DestinationIp": "203.0.113.11"
+      }
+    },
+    {
+      "id": "LAB-WIN01:4",
+      "timestamp": "2026-12-01T10:03:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 4,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:03:00Z",
+        "Image": "schtasks.exe",
+        "ParentImage": "cmd.exe",
+        "CommandLine": "schtasks.exe /Create /TN DemoReview /SC DAILY /TR \"cmd.exe /c echo demo\"",
+        "ProcessGuid": "{process-4}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:5",
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 5,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:04:00Z",
+        "Image": "powershell.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "powershell.exe -File inventory.ps1",
+        "ProcessGuid": "{process-5}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:6",
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 6,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:04:00Z",
+        "Image": "rundll32.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "rundll32.exe shell32.dll,Control_RunDLL",
+        "ProcessGuid": "{process-6}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:7",
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 7,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:04:00Z",
+        "Image": "schtasks.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "schtasks.exe /Query",
+        "ProcessGuid": "{process-7}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:8",
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 8,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:04:00Z",
+        "Image": "schtasks.exe",
+        "ParentImage": "management-agent.exe",
+        "CommandLine": "schtasks.exe /Create /TN ApprovedBackup /SC DAILY /TR backup.exe",
+        "ProcessGuid": "{process-8}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:9",
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 9,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:04:00Z",
+        "Image": "notepad.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "notepad.exe notes.txt",
+        "ProcessGuid": "{process-9}"
+      }
+    },
+    {
+      "id": "LAB-WIN01:10",
+      "timestamp": "2026-12-01T10:06:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 3,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 10,
+        "EventID": 3,
+        "UtcTime": "2026-12-01T10:06:00Z",
+        "Image": "powershell.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "",
+        "ProcessGuid": "{office-shell}",
+        "DestinationIp": "203.0.113.10"
+      }
+    },
+    {
+      "id": "LAB-WIN01:11",
+      "timestamp": "2026-12-01T10:07:00+00:00",
+      "host": "LAB-WIN01",
+      "type": 1,
+      "data": {
+        "Computer": "LAB-WIN01",
+        "EventRecordID": 11,
+        "EventID": 1,
+        "UtcTime": "2026-12-01T10:07:00Z",
+        "Image": "cmd.exe",
+        "ParentImage": "explorer.exe",
+        "CommandLine": "cmd.exe /c ver",
+        "ProcessGuid": "{process-11}"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "WIN-001-fd343dcaaf99",
+      "rule_id": "WIN-001",
+      "title": "Office application spawned a shell",
+      "technique": "T1059",
+      "severity": "medium",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:1"
+      ],
+      "timestamp": "2026-12-01T10:00:00+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "WIN-002-efb2148e5742",
+      "rule_id": "WIN-002",
+      "title": "PowerShell encoded command",
+      "technique": "T1059.001",
+      "severity": "medium",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:1"
+      ],
+      "timestamp": "2026-12-01T10:00:00+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "WIN-005-00fd8bd8f399",
+      "rule_id": "WIN-005",
+      "title": "Office-spawned shell made a network connection",
+      "technique": "T1059",
+      "severity": "high",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:1",
+        "LAB-WIN01:2"
+      ],
+      "timestamp": "2026-12-01T10:01:00+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "WIN-003-c95f4b59089e",
+      "rule_id": "WIN-003",
+      "title": "Rundll32 script protocol",
+      "technique": "T1218.011",
+      "severity": "high",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:3"
+      ],
+      "timestamp": "2026-12-01T10:02:00+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "WIN-004-19ff2b2ac987",
+      "rule_id": "WIN-004",
+      "title": "Scheduled task creation",
+      "technique": "T1053.005",
+      "severity": "medium",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:4"
+      ],
+      "timestamp": "2026-12-01T10:03:00+00:00",
+      "status": "needs_review"
+    },
+    {
+      "id": "WIN-004-5b724a1244ee",
+      "rule_id": "WIN-004",
+      "title": "Scheduled task creation",
+      "technique": "T1053.005",
+      "severity": "medium",
+      "actor": "LAB-WIN01",
+      "evidence_ids": [
+        "LAB-WIN01:8"
+      ],
+      "timestamp": "2026-12-01T10:04:00+00:00",
+      "status": "needs_review"
+    }
+  ],
+  "limitations": [
+    "Hunt leads are not confirmed intrusions.",
+    "No parent-chain reconstruction beyond supplied ParentImage.",
+    "Network correlation requires matching host and ProcessGuid within five minutes."
+  ]
+}

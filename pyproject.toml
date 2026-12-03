@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windows-threat-hunting-toolkit"
+version = "0.1.0"
+description = "Reproducible defensive cybersecurity portfolio lab"
+requires-python = ">=3.11"
+dependencies = []
+license = {text = "MIT"}
+
+[project.scripts]
+windows-threat-hunting-toolkit = "hunter:main"
+
+[tool.setuptools]
+py-modules = ["hunter"]

@@ -1,0 +1,129 @@
+{
+  "dataset": "synthetic-v1",
+  "events": [
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 1,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:00:00Z",
+      "Image": "powershell.exe",
+      "ParentImage": "WINWORD.EXE",
+      "CommandLine": "powershell.exe -NoProfile -EncodedCommand ZABlAG0AbwA=",
+      "ProcessGuid": "{office-shell}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 2,
+      "EventID": 3,
+      "UtcTime": "2026-12-01T10:01:00Z",
+      "Image": "powershell.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "",
+      "ProcessGuid": "{office-shell}",
+      "DestinationIp": "203.0.113.10",
+      "DestinationPort": "443"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 3,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:02:00Z",
+      "Image": "rundll32.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "rundll32.exe javascript:\"synthetic-demo-only\"",
+      "ProcessGuid": "{process-3}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 4,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:03:00Z",
+      "Image": "schtasks.exe",
+      "ParentImage": "cmd.exe",
+      "CommandLine": "schtasks.exe /Create /TN DemoReview /SC DAILY /TR \"cmd.exe /c echo demo\"",
+      "ProcessGuid": "{process-4}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 5,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:04:00Z",
+      "Image": "powershell.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "powershell.exe -File inventory.ps1",
+      "ProcessGuid": "{process-5}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 6,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:04:00Z",
+      "Image": "rundll32.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "rundll32.exe shell32.dll,Control_RunDLL",
+      "ProcessGuid": "{process-6}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 7,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:04:00Z",
+      "Image": "schtasks.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "schtasks.exe /Query",
+      "ProcessGuid": "{process-7}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 8,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:04:00Z",
+      "Image": "schtasks.exe",
+      "ParentImage": "management-agent.exe",
+      "CommandLine": "schtasks.exe /Create /TN ApprovedBackup /SC DAILY /TR backup.exe",
+      "ProcessGuid": "{process-8}"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 9,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:04:00Z",
+      "Image": "notepad.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "notepad.exe notes.txt",
+      "ProcessGuid": "{process-9}"
+    },
+    {
+      "Computer": "LAB-WIN02",
+      "EventRecordID": 2,
+      "EventID": 3,
+      "UtcTime": "2026-12-01T10:02:00Z",
+      "Image": "powershell.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "",
+      "ProcessGuid": "{office-shell}",
+      "DestinationIp": "203.0.113.11"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 10,
+      "EventID": 3,
+      "UtcTime": "2026-12-01T10:06:00Z",
+      "Image": "powershell.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "",
+      "ProcessGuid": "{office-shell}",
+      "DestinationIp": "203.0.113.10"
+    },
+    {
+      "Computer": "LAB-WIN01",
+      "EventRecordID": 11,
+      "EventID": 1,
+      "UtcTime": "2026-12-01T10:07:00Z",
+      "Image": "cmd.exe",
+      "ParentImage": "explorer.exe",
+      "CommandLine": "cmd.exe /c ver",
+      "ProcessGuid": "{process-11}"
+    }
+  ]
+}
